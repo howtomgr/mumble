@@ -1,0 +1,67 @@
+{
+  "category": "voice-chat",
+  "created_date": "2025-09-15T22:48:58.323600",
+  "default_ports": [
+    80,
+    443,
+    2048,
+    64738
+  ],
+  "dependencies": [
+    "libqt5core5a",
+    "libprotobuf17"
+  ],
+  "description": "Mumble is a free and open-source Voice Server. Low-latency, high quality voice chat",
+  "difficulty_level": "intermediate",
+  "documentation_url": "https://howtomgr.github.io/voice-chat/mumble",
+  "estimated_setup_time": "15-30 minutes",
+  "features": [
+    "multi-os-support",
+    "comprehensive-documentation",
+    "security-hardening",
+    "performance-optimization",
+    "backup-restore-procedures",
+    "troubleshooting-guides"
+  ],
+  "guide_path": "/voice-chat/mumble",
+  "installation_methods": [
+    "native-packages",
+    "source-compilation"
+  ],
+  "last_updated": "2025-09-15T22:48:58.323622",
+  "license": "Open Source",
+  "maintenance_status": "active",
+  "name": "mumble",
+  "repository_url": "https://github.com/howtomgr/mumble",
+  "spec_version": "2.0",
+  "subcategory": "voice-chat",
+  "supported_os": [
+    "rhel",
+    "centos",
+    "rocky",
+    "almalinux",
+    "debian",
+    "ubuntu",
+    "arch",
+    "alpine",
+    "opensuse",
+    "sles",
+    "macos",
+    "freebsd",
+    "windows"
+  ],
+  "tags": [
+    "voice-chat",
+    "containerization",
+    "orchestration",
+    "observability",
+    "data-storage",
+    "networking",
+    "security",
+    "data-protection",
+    "communication"
+  ],
+  "title": "Mumble Installation Guide",
+  "version": "1.0.0",
+  "website_url": "https://howtomgr.github.io/voice-chat/mumble"
+}
